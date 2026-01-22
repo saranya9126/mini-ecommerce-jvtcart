@@ -1,10 +1,10 @@
- JVT Cart – Mini E-Commerce Application
+# JVT Cart – Mini E-Commerce Application
 
 A full-stack mini e-commerce application that allows users to browse products, search items, add products to a cart, and place orders.
 This project is built to practice MERN stack fundamentals and real-world project structure.
 
-Features
-Frontend
+# Features Frontend
+
 
 Product listing
 
@@ -18,7 +18,7 @@ Responsive navbar
 
 Client-side routing using React Router
 
-Backend
+# Features Backend
 
 REST API for products and orders
 
@@ -30,8 +30,8 @@ JSON-based product data
 
 Order handling APIs
 
- Tech Stack
-Frontend
+# Tech Stack Frontend
+
 
 React.js
 
@@ -43,7 +43,7 @@ CSS / Bootstrap
 
 Axios (for API calls)
 
-Backend
+# Tech Stack Backend
 
 Node.js
 
